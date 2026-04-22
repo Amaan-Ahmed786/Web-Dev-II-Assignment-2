@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.weather-box,
+.history-box {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 380px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+input {
+    width: 65%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6c5ce7;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #4834d4;
+}
+
+#result {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f1f2f6;
+    border-radius: 6px;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+ul {
+    padding-left: 15px;
+}
+
+li {
+    cursor: pointer;
+    margin-bottom: 6px;
+    padding: 5px;
+    border-radius: 4px;
+    transition: 0.2s ease;
+}
+
+li:hover {
+    background-color: #dfe6e9;
+}
